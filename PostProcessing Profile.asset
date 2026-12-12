@@ -21,11 +21,11 @@ MonoBehaviour:
     value: 2
   externalLut:
     overrideState: 1
-    value: {fileID: 11700000, guid: fb8e1b785dbc006198ed51bce6df33d9, type: 3}
+    value: {fileID: 11700000, guid: 89c7b751a2669986f9ba2b3427008963, type: 3}
     defaultState: 1
   tonemapper:
     overrideState: 1
-    value: 2
+    value: 1
   toneCurveToeStrength:
     overrideState: 0
     value: 0.459
@@ -1329,10 +1329,10 @@ MonoBehaviour:
     value: 1
   intensity:
     overrideState: 1
-    value: 0.25
+    value: 0.3
   threshold:
     overrideState: 1
-    value: 1
+    value: 0.8
   softKnee:
     overrideState: 0
     value: 0.5
@@ -1373,41 +1373,3 @@ MonoBehaviour:
   settings:
   - {fileID: -965889331786734303}
   - {fileID: -9054163297368921238}
-  - {fileID: 631063037656936495}
---- !u!114 &631063037656936495
-MonoBehaviour:
-  m_ObjectHideFlags: 3
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b3f6f3f7c722b4544b97e3c75840aa33, type: 3}
-  m_Name: AutoExposure
-  m_EditorClassIdentifier: 
-  active: 1
-  enabled:
-    overrideState: 1
-    value: 1
-  filtering:
-    overrideState: 1
-    value: {x: 98, y: 99}
-  minLuminance:
-    overrideState: 1
-    value: -6
-  maxLuminance:
-    overrideState: 1
-    value: -4
-  keyValue:
-    overrideState: 1
-    value: 0.05
-  eyeAdaptation:
-    overrideState: 1
-    value: 0
-  speedUp:
-    overrideState: 1
-    value: 3
-  speedDown:
-    overrideState: 1
-    value: 0.3
