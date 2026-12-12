@@ -26,8 +26,9 @@ This Unity pack is inspired by the original [AgX by Troy Sobotka](https://github
   - Greyscale
 
 - My custom variants
+  - Agx - Atmos (Saturation 1.2, Contrast 1.05, Gain 1.3, Lift -0.05) - my default for VRChat
   - AgX - Powerful (My first attempt to bring back contrast, colors and brightness)
-  - Agx - Hue (Based on AgX - Powerful, but with a little less power and more saturation (Slope 1.1, Power 1.1, Saturation 1.3), I recommend using this one!)
+  - Agx - Hue (Based on AgX - Powerful, but with a little less power and more saturation (Slope 1.1, Power 1.1, Saturation 1.3))
 
 Check out the [Blender release notes](https://developer.blender.org/docs/release_notes/4.0/color_management/) for more information about AgX.
 
